@@ -46,6 +46,10 @@ public class Student {
         System.out.println("Marks: " + marks);
         System.out.println("Grade: " + StudentUtils.calculateGrade(marks));
         System.out.println("-------------------------");
+<<<<<<< HEAD
         System.out.println("new line added 1111");
+=======
+        wetyuigit 
+>>>>>>> new
     }
 }
